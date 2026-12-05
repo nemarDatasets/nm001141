@@ -1,0 +1,78 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Garrett Honke": {},
+    "Kenneth J. Kurtz": {},
+    "Sarah Laszlo": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17605/osf.io/ctzhk",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.neuropsychologia.2020.107388",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.31234/osf.io/dfhjv",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001141",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001141",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Similarity Judgments Predict N400 Amplitude Differences between Taxonomic Category Members and Thematic Associates",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "3.23 GB (121 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "EEG dataset from 60 participants examining why people often judge thematic associates (e.g., DOG-BONE) as more similar than taxonomic category members (e.g., DOG-CAT). Participants were assessed on reading and language ability, then ERPs were recorded during a passive sequential word reading task with pseudowords and taxonomically related, thematically related, and unrelated word sequences. Similarity judgments were collected afterwards and related to N400 amplitude differences.",
+  "methods_description": "Participants completed reading and language assessments, then EEG was recorded (BrainVision, Brain Products, 500 Hz) during a passive sequential word reading task with pseudowords and taxonomically related, thematically related, and unrelated word sequences. Triad similarity judgments were collected afterwards.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "event-related potentials"
+    },
+    {
+      "term": "N400"
+    },
+    {
+      "term": "semantic similarity"
+    },
+    {
+      "term": "taxonomic and thematic relations"
+    },
+    {
+      "term": "word reading"
+    }
+  ],
+  "source_hash": "7463b36be873f99d3783431599d243384842c111951b303b9061f76e867d175d"
+}
