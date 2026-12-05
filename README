@@ -1,0 +1,43 @@
+# Similarity Judgments Predict N400 Amplitude Differences between Taxonomic Category Members and Thematic Associates
+
+## What this dataset is
+
+BIDS (raw) EEG dataset: Similarity Judgments Predict N400 Amplitude Differences between Taxonomic Category Members and Thematic Associates. This deposit contains 60 participant(s); 60 EEG recording(s); task(s): similarityjudgmentspredict. Source record: https://osf.io/ctzhk/.
+Human similarity judgments do not reliably conform to the predictions of leading theories of psychological similarity. Evidence from the triad similarity judgment task shows that people often identify thematic associates like DOG and BONE as more similar than taxonomic category members like DOG and CAT, even though thematic associates lack the type of featural or relational similarity that is foundational to theories of psychological similarity. This specific failure to predict human behavior has been addressed as a consequence of education and other individual differences, an artifact of the triad similarity judgment paradigm, or a shortcoming in psychological accounts of similarity. We investigated the judged similarity of semantically-related concepts (taxonomic category members and thematic associates) as it relates to other task-independent measures of semantic knowledge and access. Participants were assessed on reading and language ability, then event-related potentials (ERPs) were collected during a passive, sequential word reading task that presented pseudowords and taxonomically-related, thematically-related, and unrelated word sequences, and, finally, similarity judgments
+
+This BIDS dataset contains 60 recordings (60 BrainVision) from 60 subject labels, 32.1 h of data in total (measured from the file headers).
+
+
+## Citation and contact
+
+Garrett Honke, Kenneth J. Kurtz, Sarah Laszlo. "Similarity Judgments Predict N400 Amplitude Differences between Taxonomic Category Members and Thematic Associates". https://osf.io/ctzhk/. This deposit is a signal-identical BIDS conversion of that release.
+
+## Source
+Upstream record: Similarity Judgments Predict N400 Amplitude Differences between Taxonomic Category Members and Thematic Associates, https://doi.org/10.17605/osf.io/ctzhk (CC0-1.0), retrieved 2026-12-05.
+Associated publication: https://doi.org/10.1016/j.neuropsychologia.2020.107388
+Participant count: the upstream record text states no participant count; the 60 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
+
+## What was converted
+- Every EEG/physiological recording in EDF, BDF, BrainVision or WFDB format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
+- BrainVision files (header, marker and data file) are copied apart from file renaming and the references between the three files (anonymisation edits, if any were made, are listed below); the markers are also listed in `events.tsv`.
+- The file names carry no task name; the task label `similarityjudgmentspredict` was taken from the upstream record text (the upstream record title in condensed form; no file or folder name carries a task name).
+
+- Anonymisation edit in BrainVision marker files: the acquisition date/time field of the `New Segment` marker is set to `19000101000000000000` in 60 of the 60 .vmrk files (the NEMAR identifier sanitiser replaces the recording date); marker positions, types and descriptions are unchanged.
+
+- The free-text `[Comment]` block of the BrainVision headers (amplifier set-up and impedance table, which the NEMAR identifier screen flags as possible names) was emptied (the `[Comment]` section header is kept, its text is removed) in all 58 headers; channel table, markers and data are unchanged.
+
+## What was left out
+Everything that is not a raw recording: stimulus files, analysis code, derived or preprocessed data, documents, spreadsheets and archives. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+
+## Conversion
+
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 500.0 Hz.
+
+## Licence and ethics status (2026-12-05)
+
+- Licence recorded for this deposit: CC0-1.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: The study was approved by the Internal Review Board of Binghamton University. (https://doi.org/10.1016/j.neuropsychologia.2020.107388).
+
+## At a glance
+
+- 60 participant(s); 60 EEG recording(s); task(s): similarityjudgmentspredict; device (sidecar): Brain Products; sampling 500.0 Hz (conversion is signal-identical; details in Conversion above).

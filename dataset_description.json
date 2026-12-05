@@ -1,0 +1,27 @@
+{
+  "Name": "Similarity Judgments Predict N400 Amplitude Differences between Taxonomic Category Members and Thematic Associates",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Garrett Honke",
+    "Kenneth J. Kurtz",
+    "Sarah Laszlo"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.17605/osf.io/ctzhk",
+      "URL": "https://osf.io/ctzhk/"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.neuropsychologia.2020.107388",
+    "https://osf.io/ctzhk/",
+    "https://doi.org/10.31234/osf.io/dfhjv"
+  ],
+  "EthicsApprovals": [
+    "The study was approved by the Internal Review Board of Binghamton University. (https://doi.org/10.1016/j.neuropsychologia.2020.107388)"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
