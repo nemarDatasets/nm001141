@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Similarity Judgments Predict N400 Amplitude Differences between Taxonomic Category Members and Thematic Associates",
-  "description": "Raw EEG recordings from 58 undergraduate participants performing a passive, sequential word reading task with pseudowords and taxonomically related, thematically related, and unrelated word sequences. The study tests whether triad-based similarity judgments predict N400 amplitude differences between taxonomic category members and thematic associates. Only the EEG phase is included; the reading and language assessments, behavioural similarity judgments, and analysis code remain in the upstream OSF project.",
-  "methods_description": "EEG was recorded with a BrainVision BrainAmp DC amplifier at 500 Hz with 16-bit resolution, using an elastic EasyCap with 26 Ag/AgCl scalp electrodes plus EOG electrodes. Impedance was kept below 2 kOhm and the recording was referenced online to the left mastoid. Participants pressed a button when a presented letter string was a pseudoword.",
+  "description": "Raw BIDS EEG dataset from 58 undergraduate participants who passively read sequences of pseudowords and of taxonomically related, thematically related, and unrelated words while ERPs were recorded. The study tests whether triad-based similarity judgments predict N400 amplitude differences between taxonomic category members and thematic associates, and whether individual differences in reading and language ability independently predict N400 amplitude. Only the EEG recordings from the word reading phase are included; behavioural and assessment data remain in the upstream OSF project.",
+  "methods_description": "Continuous EEG was recorded with a BrainVision BrainAmp DC amplifier at 500 Hz (16-bit) using an elastic EasyCap with 26 Ag/AgCl scalp electrodes plus mastoid and EOG channels, with impedance kept below 2 kOhm and an on-line left mastoid reference. Participants performed a passive sequential word reading task and pressed a button when a letter string was a pseudoword.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,10 +25,10 @@
       "term": "semantic similarity"
     },
     {
-      "term": "word reading"
+      "term": "taxonomic and thematic relations"
     },
     {
-      "term": "taxonomic and thematic relations"
+      "term": "word reading"
     }
   ],
   "related_identifiers": [
@@ -58,6 +58,22 @@
       "relation_type": "IsDescribedBy"
     }
   ],
+  "funding_references": [
+    {
+      "funder_name": "NSF",
+      "award_number": "CAREER-1252975"
+    },
+    {
+      "funder_name": "NSF",
+      "award_number": "SBE-1422417",
+      "award_title": "TWC"
+    },
+    {
+      "funder_name": "NSF",
+      "award_number": "SBE-1564046",
+      "award_title": "TWC"
+    }
+  ],
   "resource_type_general": "Dataset",
   "resource_type_specific": "EEG Dataset",
   "modalities": [
@@ -74,19 +90,5 @@
     ".vmrk",
     ".yml"
   ],
-  "funding_references": [
-    {
-      "funder_name": "NSF",
-      "award_number": "CAREER-1252975"
-    },
-    {
-      "funder_name": "NSF",
-      "award_number": "TWC SBE-1422417"
-    },
-    {
-      "funder_name": "NSF",
-      "award_number": "TWC SBE-1564046"
-    }
-  ],
-  "source_hash": "d0e311e446ffd09fe04c3a16f1af304f934e2972d6930f03fa80e0d4a5b58b55"
+  "source_hash": "1934eafada9b55fc54fbba94b5d89769ed21388ee2ee68bea7fe1256babc2998"
 }
