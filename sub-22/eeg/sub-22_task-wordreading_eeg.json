@@ -10,7 +10,9 @@
   "PowerLineFrequency": "n/a",
   "SamplingFrequency": 500.0,
   "SoftwareFilters": {
-    "Vision Recorder software filters": "Disabled (as stated in the original header)"
+    "Vision Recorder software filters": {
+      "Status": "disabled (as stated in the original header)"
+    }
   },
   "HardwareFilters": {
     "Highpass RC filter": {
@@ -20,7 +22,9 @@
     "Lowpass filter": {
       "Cutoff (Hz)": 250
     },
-    "Notch filter": "Off (as stated in the original header)"
+    "Notch filter": {
+      "Status": "off (as stated in the original header)"
+    }
   },
   "RecordingDuration": 2074.798,
   "RecordingType": "continuous",
