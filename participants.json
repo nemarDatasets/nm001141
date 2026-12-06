@@ -1,5 +1,5 @@
 {
   "participant_id": {
-    "Description": "Subject label taken from the upstream file or folder names"
+    "Description": "Participant number (pid) used in the upstream EEG file names; the upstream file pid_key.csv lists the same 58 numbers. Participants 36 and 58 each have two upstream files, kept as run-01 and run-02."
   }
 }

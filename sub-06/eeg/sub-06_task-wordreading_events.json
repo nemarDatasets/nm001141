@@ -1,0 +1,34 @@
+{
+  "onset": {
+    "Description": "Onset of the marker in seconds from the first data point of the recording (marker position in samples minus 1, divided by 500).",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Marker size as recorded in the .vmrk file (1 sample = 0.002 s); the triggers are impulse markers.",
+    "Units": "s"
+  },
+  "marker": {
+    "Description": "Marker description exactly as written in the .vmrk file (type 'Stimulus'), for example 'S 14' or 'S100'."
+  },
+  "sample": {
+    "Description": "Zero-based sample index of the marker in the recording (the .vmrk position minus 1)."
+  },
+  "value": {
+    "Description": "Trigger code exactly as recorded: the integer N of the Stimulus marker 'S N' in the .vmrk file (for example 'S 14' is 14, 'S100' is 100). It is not an index assigned during conversion."
+  },
+  "trial_type": {
+    "Description": "Role of the marker in the trial. The three code fields sent after each trial start follow the order of the upstream presentation script (tthemerp.m: trial start, experiment code at stimulus onset, item code, category code, trial end) and the upstream bin descriptor (item_inventory_bdf.txt: {100}.{experiment code}{item 1-80}{category 1-6}{99}). Roles were assigned only to trials that contain exactly this sequence (button presses, code 255, may occur anywhere); other codes are 'unassigned_code'.",
+    "Levels": {
+      "trial_start": "Code 100: trial start (trial_start_pins in the upstream presentation script; first element of every bin pattern in the bin descriptor).",
+      "unrelated_reg": "Code at stimulus onset in the range 10-22: the range the upstream bin descriptor lists under its bin 'unrelated_reg'.",
+      "pseudowords": "Code at stimulus onset 23 or 27: the values the upstream bin descriptor lists under its 'pseudowords_*' bins (the presentation script prints 'Categories 23 - 27 should be followed by 255', i.e. a button press).",
+      "taxonomic": "Code at stimulus onset 110 or 111: the values the upstream bin descriptor lists under its bin 'taxonomic'.",
+      "thematic": "Code at stimulus onset 220 or 222: the values the upstream bin descriptor lists under its bin 'thematic'.",
+      "item_code": "Item code, value 1-80, sent when the fixation cross is redrawn after the 500 ms stimulus (item_code in the presentation script). It is the concept-set number (set_id in the upstream bin_key.csv; the bin name CHAUFFEUR_014_06_42 corresponds to pattern {100}.{14}{42}{6}{99}, i.e. experiment code 14, item code 42, category code 6).",
+      "cat_code": "Category code, value 1-6 (cat_code in the presentation script), sent about 1 s after the item code. The meaning of individual values is not documented in the files of this deposit.",
+      "trial_end": "Code 99: trial end / blink-break cue (trial_end_pins in the upstream presentation script; last element of every bin pattern).",
+      "response": "Code 255: participant button press (bin 'responses' in the upstream bin descriptor).",
+      "unassigned_code": "A code other than 100, 99 and 255 that is not part of a complete trial sequence 100, experiment code, item code, category code, 99 in this recording; its role is not documented upstream."
+    }
+  }
+}

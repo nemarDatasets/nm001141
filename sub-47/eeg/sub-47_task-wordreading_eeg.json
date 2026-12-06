@@ -1,0 +1,36 @@
+{
+  "TaskName": "wordreading",
+  "TaskDescription": "Continuous stream of images of letter strings (real words and pseudowords) presented one at a time: each trial had a 333-666 ms jittered fixation cross, the letter string for 500 ms, a 1000 ms post-stimulus fixation cross and a 1250 ms blink break. Each letter string could be preceded by a member of the same taxonomic category, a member of the same thematic category, an unrelated concept, or a pseudoword. The record describes this as a passive, sequential word reading task; the paper states that participants pressed a button when a pseudoword appeared (a pseudoword identification / lexical decision task used to confirm attention), and that the semantic relations of interest were unrelated to that task. Four counter-balanced presentation orders were used; breaks were provided between blocks (after approximately 100 trials).",
+  "Instructions": "press a button as fast as possible when the image presented on the screen contained a string of letters that was not a word",
+  "InstitutionName": "Binghamton University (SUNY)",
+  "Manufacturer": "Brain Products",
+  "ManufacturersModelName": "BrainAmp DC",
+  "CapManufacturer": "EasyCap",
+  "CapManufacturersModelName": "elastic EasyCap, 26 geodesically arranged ring-sintered Ag/AgCl electrodes",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 500.0,
+  "SoftwareFilters": {
+    "Vision Recorder software filters": "Disabled (as stated in the original header)"
+  },
+  "HardwareFilters": {
+    "Highpass RC filter": {
+      "Time constant (s)": 10,
+      "Half amplitude cutoff (Hz)": 0.0159
+    },
+    "Lowpass filter": {
+      "Cutoff (Hz)": 250
+    },
+    "Notch filter": "Off (as stated in the original header)"
+  },
+  "RecordingDuration": 2033.758,
+  "RecordingType": "continuous",
+  "EEGReference": "left mastoid (on-line)",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "geodesically arranged (equidistant) electrodes on an elastic EasyCap, not the 10-20 system; electrode labels as in the recording header",
+  "EEGChannelCount": 27,
+  "EOGChannelCount": 3,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0
+}

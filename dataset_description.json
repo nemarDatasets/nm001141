@@ -20,8 +20,13 @@
     "https://doi.org/10.31234/osf.io/dfhjv"
   ],
   "EthicsApprovals": [
-    "The study was approved by the Internal Review Board of Binghamton University. (https://doi.org/10.1016/j.neuropsychologia.2020.107388)"
+    "The study was approved by the Internal Review Board of Binghamton University."
   ],
-  "Version": "1.0.1",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Version": "1.0.2",
+  "HowToAcknowledge": "Please cite the original data release (doi:10.17605/osf.io/ctzhk) and the associated publication (doi:10.1016/j.neuropsychologia.2020.107388).",
+  "Funding": [
+    "NSF CAREER-1252975",
+    "NSF TWC SBE-1422417",
+    "NSF TWC SBE-1564046"
+  ]
 }

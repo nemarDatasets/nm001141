@@ -1,3 +1,11 @@
+1.0.2 2026-12-06
+  - Corrected participants: 58 participants as in the paper. The second upstream files of participants 36 and 58 (upstream names 36c and 58b) were stored as separate subjects sub-36c and sub-58b; they are now run-02 of sub-36 and sub-58 (the first files are run-01).
+  - Task label changed from the record title fragment "similarityjudgmentspredict" to "wordreading" (the record's passive, sequential word reading task); TaskName and TaskDescription written from the record and the paper.
+  - Channels LE, LHE and RHE typed EOG (they were EEG); EEGChannelCount 27, EOGChannelCount 3; reference, hardware filters, cap and amplifier model filled in from the paper and the recording headers.
+  - events.tsv rebuilt from the markers of each recording (new column marker holds the marker description as written in the .vmrk file): value holds the trigger code as recorded (it held an index assigned during conversion), trial_type names the documented role of the code; events.json describes the documented codes only.
+  - README rewritten: complete record abstract, participant and recording counts, what was converted, changed in headers and left out, ethics sentence quoted from the paper, licence. EthicsApprovals is now the sentence alone (the DOI is in the README). Participants and the dataset description in .nemar/metadata.json corrected.
+  - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
+
 1.0.1 2026-12-05
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.
