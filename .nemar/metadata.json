@@ -1,11 +1,36 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Similarity Judgments Predict N400 Amplitude Differences between Taxonomic Category Members and Thematic Associates",
+  "description": "Raw EEG recordings from 58 undergraduate participants performing a passive, sequential word reading task with pseudowords and taxonomically related, thematically related, and unrelated word sequences. The study tests whether triad-based similarity judgments predict N400 amplitude differences between taxonomic category members and thematic associates. Only the EEG phase is included; the reading and language assessments, behavioural similarity judgments, and analysis code remain in the upstream OSF project.",
+  "methods_description": "EEG was recorded with a BrainVision BrainAmp DC amplifier at 500 Hz with 16-bit resolution, using an elastic EasyCap with 26 Ag/AgCl scalp electrodes plus EOG electrodes. Impedance was kept below 2 kOhm and the recording was referenced online to the left mastoid. Participants pressed a button when a presented letter string was a pseudoword.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Garrett Honke": {},
     "Kenneth J. Kurtz": {},
     "Sarah Laszlo": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "N400"
+    },
+    {
+      "term": "event-related potentials"
+    },
+    {
+      "term": "semantic similarity"
+    },
+    {
+      "term": "word reading"
+    },
+    {
+      "term": "taxonomic and thematic relations"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17605/osf.io/ctzhk",
@@ -33,16 +58,13 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Similarity Judgments Predict N400 Amplitude Differences between Taxonomic Category Members and Thematic Associates",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
-    "3.23 GB (121 files)"
+    "3.23 GB (181 files)"
   ],
   "formats": [
     ".eeg",
@@ -52,27 +74,19 @@
     ".vmrk",
     ".yml"
   ],
-  "description": "EEG dataset from 58 participants examining why people often judge thematic associates (e.g., DOG-BONE) as more similar than taxonomic category members (e.g., DOG-CAT). Participants were assessed on reading and language ability, then ERPs were recorded during a passive sequential word reading task with pseudowords and taxonomically related, thematically related, and unrelated word sequences. Similarity judgments were collected afterwards and related to N400 amplitude differences. This deposit holds the raw EEG recordings of the word reading phase.",
-  "methods_description": "Participants completed reading and language assessments, then EEG was recorded (BrainVision BrainAmp DC, 500 Hz, 30 channels including 3 EOG channels, left-mastoid on-line reference) during a passive sequential word reading task with pseudowords and taxonomically related, thematically related, and unrelated word sequences (button press for pseudowords). Triad similarity judgments were collected afterwards and are not part of this deposit.",
-  "keywords": [
+  "funding_references": [
     {
-      "term": "EEG"
+      "funder_name": "NSF",
+      "award_number": "CAREER-1252975"
     },
     {
-      "term": "event-related potentials"
+      "funder_name": "NSF",
+      "award_number": "TWC SBE-1422417"
     },
     {
-      "term": "N400"
-    },
-    {
-      "term": "semantic similarity"
-    },
-    {
-      "term": "taxonomic and thematic relations"
-    },
-    {
-      "term": "word reading"
+      "funder_name": "NSF",
+      "award_number": "TWC SBE-1564046"
     }
   ],
-  "source_hash": "7463b36be873f99d3783431599d243384842c111951b303b9061f76e867d175d"
+  "source_hash": "d0e311e446ffd09fe04c3a16f1af304f934e2972d6930f03fa80e0d4a5b58b55"
 }
