@@ -1,3 +1,6 @@
+1.0.3 2026-12-13
+  - Update metadata date.
+
 1.0.2 2026-12-06
   - Corrected participants: 58 participants as in the paper. The second upstream files of participants 36 and 58 (upstream names 36c and 58b) were stored as separate subjects sub-36c and sub-58b; they are now run-02 of sub-36 and sub-58 (the first files are run-01).
   - Task label changed from the record title fragment "similarityjudgmentspredict" to "wordreading" (the record's passive, sequential word reading task); TaskName and TaskDescription written from the record and the paper.
