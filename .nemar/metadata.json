@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Similarity Judgments Predict N400 Amplitude Differences between Taxonomic Category Members and Thematic Associates",
-  "description": "An EEG dataset of 58 undergraduate participants recorded during a passive, sequential word reading task. The stimuli were pseudowords and taxonomically related, thematically related, and unrelated word sequences. The study tests whether triad-based similarity judgments predict N400 amplitude differences between taxonomic category members and thematic associates. It also examines the contribution of individual differences in reading and language ability. Only the raw BrainVision EEG recordings of the word reading phase are included.",
-  "methods_description": "Continuous EEG was recorded with a BrainVision BrainAmp DC amplifier at 500 Hz (16-bit) from an elastic EasyCap with 26 Ag/AgCl scalp electrodes, a right mastoid electrode and EOG electrodes, with impedance below 2 kOhm and an on-line left mastoid reference. Participants passively read word sequences and pressed a button when a letter string was a pseudoword.",
+  "description": "Raw BIDS EEG dataset of 58 undergraduate participants (60 continuous BrainVision recordings, 30 channels, 500 Hz) performing a passive sequential word reading task with pseudowords and taxonomically related, thematically related, and unrelated word sequences. The study tested whether triad-based similarity judgments predict N400 amplitude differences between taxonomic category members and thematic associates, and whether reading and language ability independently predict ERP amplitude. Only the EEG recordings of the word reading phase are included; behavioral and assessment data remain in the source OSF project.",
+  "methods_description": "EEG was recorded with a BrainVision BrainAmp DC amplifier at 500 Hz (16-bit) using an elastic EasyCap with 26 Ag/AgCl scalp electrodes plus EOG and mastoid electrodes, impedance below 2 kOhm, and an online left-mastoid reference. Participants passively read word sequences and pressed a button for pseudowords to confirm attention.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,12 +29,6 @@
     },
     {
       "term": "taxonomic and thematic relations"
-    },
-    {
-      "term": "lexical decision"
-    },
-    {
-      "term": "semantic memory"
     }
   ],
   "related_identifiers": [
@@ -51,7 +45,7 @@
     {
       "identifier": "10.31234/osf.io/dfhjv",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001141",
@@ -94,5 +88,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "603b4012b428336c7d2252cdae9420a30dfb8a70c523ededa5cd908cf834f51d"
+  "source_hash": "303054eedf47ad67d3c325ae4462244b40f53e7551edd0f1e68e1c5005b5a89b"
 }
