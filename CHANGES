@@ -1,3 +1,6 @@
+1.0.6 2026-12-26
+	- Disambiguated reused numeric event codes (1, 10, 11) in *_events.tsv value column while preserving raw trigger codes in marker, and regenerated regular-Git derivatives/neuralreport/report.html across 60 hydrated BrainVision recordings.
+
 1.0.5	2026-12-26
   - Documented the 60 current headers, earlier versions and anonymization in README.md.
   - Pinned the OSF snapshot to 2020-02-10, clarified participant labels and added the CC0-1.0 license text.

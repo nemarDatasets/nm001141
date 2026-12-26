@@ -23,7 +23,7 @@
   "EthicsApprovals": [
     "The study was approved by the Internal Review Board of Binghamton University."
   ],
-  "Version": "1.0.5",
+  "Version": "1.0.6",
   "HowToAcknowledge": "Please cite the original data release (doi:10.17605/osf.io/ctzhk) and the associated publication (doi:10.1016/j.neuropsychologia.2020.107388).",
   "Funding": [
     "NSF CAREER-1252975",

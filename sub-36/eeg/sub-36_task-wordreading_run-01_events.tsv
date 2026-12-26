@@ -1,7 +1,7 @@
 onset	duration	trial_type	value	sample	marker
 25.352	0.002	response	255	12676	S255
 25.578	0.002	trial_start	100	12789	S100
-26.194	0.002	unrelated_reg	10	13097	S 10
+26.194	0.002	unrelated_reg	1001	13097	S 10
 26.690	0.002	item_code	22	13345	S 22
 27.356	0.002	response	255	13678	S255
 27.690	0.002	cat_code	5	13845	S  5
@@ -14,10 +14,10 @@ onset	duration	trial_type	value	sample	marker
 41.558	0.002	trial_start	100	20779	S100
 41.926	0.002	taxonomic	111	20963	S111
 42.424	0.002	item_code	22	21212	S 22
-43.426	0.002	cat_code	1	21713	S  1
+43.426	0.002	cat_code	1002	21713	S  1
 43.676	0.002	trial_end	99	21838	S 99
 45.676	0.002	trial_start	100	22838	S100
-46.326	0.002	unrelated_reg	11	23163	S 11
+46.326	0.002	unrelated_reg	1001	23163	S 11
 46.826	0.002	item_code	22	23413	S 22
 47.826	0.002	cat_code	6	23913	S  6
 48.076	0.002	trial_end	99	24038	S 99
@@ -46,10 +46,10 @@ onset	duration	trial_type	value	sample	marker
 66.926	0.002	trial_start	100	33463	S100
 67.592	0.002	thematic	222	33796	S222
 68.092	0.002	item_code	26	34046	S 26
-69.092	0.002	cat_code	1	34546	S  1
+69.092	0.002	cat_code	1002	34546	S  1
 69.342	0.002	trial_end	99	34671	S 99
 71.344	0.002	trial_start	100	35672	S100
-72.010	0.002	unrelated_reg	11	36005	S 11
+72.010	0.002	unrelated_reg	1001	36005	S 11
 72.510	0.002	item_code	26	36255	S 26
 73.510	0.002	cat_code	6	36755	S  6
 73.760	0.002	trial_end	99	36880	S 99
@@ -67,7 +67,7 @@ onset	duration	trial_type	value	sample	marker
 84.310	0.002	trial_start	100	42155	S100
 84.978	0.002	unrelated_reg	15	42489	S 15
 85.478	0.002	item_code	80	42739	S 80
-86.478	0.002	cat_code	1	43239	S  1
+86.478	0.002	cat_code	1002	43239	S  1
 86.728	0.002	trial_end	99	43364	S 99
 88.728	0.002	trial_start	100	44364	S100
 89.228	0.002	taxonomic	110	44614	S110
@@ -80,7 +80,7 @@ onset	duration	trial_type	value	sample	marker
 95.078	0.002	cat_code	6	47539	S  6
 95.328	0.002	trial_end	99	47664	S 99
 97.328	0.002	trial_start	100	48664	S100
-97.694	0.002	unrelated_reg	10	48847	S 10
+97.694	0.002	unrelated_reg	1001	48847	S 10
 98.194	0.002	item_code	48	49097	S 48
 99.194	0.002	cat_code	5	49597	S  5
 99.444	0.002	trial_end	99	49722	S 99
@@ -98,10 +98,10 @@ onset	duration	trial_type	value	sample	marker
 110.062	0.002	trial_start	100	55031	S100
 110.662	0.002	thematic	222	55331	S222
 111.162	0.002	item_code	48	55581	S 48
-112.162	0.002	cat_code	1	56081	S  1
+112.162	0.002	cat_code	1002	56081	S  1
 112.412	0.002	trial_end	99	56206	S 99
 114.412	0.002	trial_start	100	57206	S100
-115.078	0.002	unrelated_reg	11	57539	S 11
+115.078	0.002	unrelated_reg	1001	57539	S 11
 115.578	0.002	item_code	48	57789	S 48
 116.578	0.002	cat_code	6	58289	S  6
 116.828	0.002	trial_end	99	58414	S 99
@@ -113,7 +113,7 @@ onset	duration	trial_type	value	sample	marker
 123.128	0.002	trial_start	100	61564	S100
 123.462	0.002	unrelated_reg	15	61731	S 15
 123.962	0.002	item_code	20	61981	S 20
-124.962	0.002	cat_code	1	62481	S  1
+124.962	0.002	cat_code	1002	62481	S  1
 125.212	0.002	trial_end	99	62606	S 99
 127.212	0.002	trial_start	100	63606	S100
 127.830	0.002	thematic	220	63915	S220
@@ -133,7 +133,7 @@ onset	duration	trial_type	value	sample	marker
 140.296	0.002	trial_start	100	70148	S100
 140.880	0.002	unrelated_reg	21	70440	S 21
 141.380	0.002	item_code	19	70690	S 19
-142.380	0.002	cat_code	1	71190	S  1
+142.380	0.002	cat_code	1002	71190	S  1
 142.630	0.002	trial_end	99	71315	S 99
 144.630	0.002	trial_start	100	72315	S100
 145.214	0.002	taxonomic	110	72607	S110
@@ -146,7 +146,7 @@ onset	duration	trial_type	value	sample	marker
 150.932	0.002	cat_code	6	75466	S  6
 151.180	0.002	trial_end	99	75590	S 99
 153.180	0.002	trial_start	100	76590	S100
-153.730	0.002	unrelated_reg	10	76865	S 10
+153.730	0.002	unrelated_reg	1001	76865	S 10
 154.230	0.002	item_code	19	77115	S 19
 155.230	0.002	cat_code	5	77615	S  5
 155.480	0.002	trial_end	99	77740	S 99
@@ -170,15 +170,15 @@ onset	duration	trial_type	value	sample	marker
 170.014	0.002	trial_start	100	85007	S100
 170.432	0.002	taxonomic	111	85216	S111
 170.932	0.002	item_code	44	85466	S 44
-171.932	0.002	cat_code	1	85966	S  1
+171.932	0.002	cat_code	1002	85966	S  1
 172.182	0.002	trial_end	99	86091	S 99
 174.182	0.002	trial_start	100	87091	S100
-174.514	0.002	unrelated_reg	11	87257	S 11
+174.514	0.002	unrelated_reg	1001	87257	S 11
 175.014	0.002	item_code	44	87507	S 44
 176.014	0.002	cat_code	6	88007	S  6
 176.264	0.002	trial_end	99	88132	S 99
 178.266	0.002	trial_start	100	89133	S100
-178.632	0.002	unrelated_reg	10	89316	S 10
+178.632	0.002	unrelated_reg	1001	89316	S 10
 179.132	0.002	item_code	44	89566	S 44
 180.132	0.002	cat_code	5	90066	S  5
 180.382	0.002	trial_end	99	90191	S 99
@@ -201,10 +201,10 @@ onset	duration	trial_type	value	sample	marker
 195.250	0.002	trial_start	100	97625	S100
 195.900	0.002	thematic	222	97950	S222
 196.400	0.002	item_code	60	98200	S 60
-197.400	0.002	cat_code	1	98700	S  1
+197.400	0.002	cat_code	1002	98700	S  1
 197.650	0.002	trial_end	99	98825	S 99
 199.650	0.002	trial_start	100	99825	S100
-199.982	0.002	unrelated_reg	11	99991	S 11
+199.982	0.002	unrelated_reg	1001	99991	S 11
 200.482	0.002	item_code	60	100241	S 60
 201.482	0.002	cat_code	6	100741	S  6
 201.732	0.002	trial_end	99	100866	S 99
@@ -222,7 +222,7 @@ onset	duration	trial_type	value	sample	marker
 275.054	0.002	trial_start	100	137527	S100
 275.654	0.002	unrelated_reg	15	137827	S 15
 276.154	0.002	item_code	17	138077	S 17
-277.154	0.002	cat_code	1	138577	S  1
+277.154	0.002	cat_code	1002	138577	S  1
 277.404	0.002	trial_end	99	138702	S 99
 279.404	0.002	trial_start	100	139702	S100
 280.004	0.002	taxonomic	110	140002	S110
@@ -235,7 +235,7 @@ onset	duration	trial_type	value	sample	marker
 285.638	0.002	cat_code	5	142819	S  5
 285.888	0.002	trial_end	99	142944	S 99
 287.888	0.002	trial_start	100	143944	S100
-288.388	0.002	unrelated_reg	10	144194	S 10
+288.388	0.002	unrelated_reg	1001	144194	S 10
 288.888	0.002	item_code	54	144444	S 54
 289.888	0.002	cat_code	6	144944	S  6
 290.138	0.002	trial_end	99	145069	S 99
@@ -247,10 +247,10 @@ onset	duration	trial_type	value	sample	marker
 296.372	0.002	trial_start	100	148186	S100
 296.922	0.002	thematic	222	148461	S222
 297.422	0.002	item_code	54	148711	S 54
-298.422	0.002	cat_code	1	149211	S  1
+298.422	0.002	cat_code	1002	149211	S  1
 298.672	0.002	trial_end	99	149336	S 99
 300.672	0.002	trial_start	100	150336	S100
-301.238	0.002	unrelated_reg	11	150619	S 11
+301.238	0.002	unrelated_reg	1001	150619	S 11
 301.738	0.002	item_code	54	150869	S 54
 302.738	0.002	cat_code	5	151369	S  5
 302.988	0.002	trial_end	99	151494	S 99
@@ -274,5 +274,5 @@ onset	duration	trial_type	value	sample	marker
 317.806	0.002	trial_start	100	158903	S100
 318.356	0.002	taxonomic	111	159178	S111
 318.856	0.002	item_code	55	159428	S 55
-319.856	0.002	cat_code	1	159928	S  1
+319.856	0.002	cat_code	1002	159928	S  1
 320.106	0.002	trial_end	99	160053	S 99
