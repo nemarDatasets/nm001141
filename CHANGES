@@ -1,3 +1,6 @@
+1.0.7 2026-12-26
+	- Disambiguated all 17 remaining reused numeric event codes in *_events.tsv value column (raw trigger codes preserved in marker).
+
 1.0.6 2026-12-26
 	- Disambiguated reused numeric event codes (1, 10, 11) in *_events.tsv value column while preserving raw trigger codes in marker, and regenerated regular-Git derivatives/neuralreport/report.html across 60 hydrated BrainVision recordings.
 
