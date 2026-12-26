@@ -60,3 +60,7 @@ The dataset follows the BIDS-EEG directory layout:
 - `dataset_description.json`, `participants.tsv`, `participants.json`, `LICENSE`, `README.md`, `CHANGES`
 - `sub-XX/eeg/` containing the BrainVision recording triplet (`_eeg.vhdr`, `_eeg.vmrk`, `_eeg.eeg`) and sidecars (`_eeg.json`, `_channels.tsv`, `_events.tsv`, `_events.json`)
 - `derivatives/neuralreport/report.html` containing the NeuralReport summary
+
+
+## Event Codes
+Reused numeric trigger codes in `*_events.tsv` were disambiguated in the `value` column (mapped consistently by `trial_type`: `unrelated_reg=1001`, `cat_code=1002`, `item_code=1003`, `unassigned_code=1004`, `pseudowords=1005`), while the original raw trigger codes are preserved in the `marker` column.
