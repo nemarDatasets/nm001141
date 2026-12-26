@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Similarity Judgments Predict N400 Amplitude Differences between Taxonomic Category Members and Thematic Associates",
-  "description": "Raw BIDS EEG dataset of 58 undergraduate participants (60 continuous BrainVision recordings, 30 channels, 500 Hz) performing a passive sequential word reading task with pseudowords and taxonomically related, thematically related, and unrelated word sequences. The study tested whether triad-based similarity judgments predict N400 amplitude differences between taxonomic category members and thematic associates, and whether reading and language ability independently predict ERP amplitude. Only the EEG recordings of the word reading phase are included; behavioral and assessment data remain in the source OSF project.",
-  "methods_description": "EEG was recorded with a BrainVision BrainAmp DC amplifier at 500 Hz (16-bit) using an elastic EasyCap with 26 Ag/AgCl scalp electrodes plus EOG and mastoid electrodes, impedance below 2 kOhm, and an online left-mastoid reference. Participants passively read word sequences and pressed a button for pseudowords to confirm attention.",
+  "description": "Raw EEG dataset of 60 continuous BrainVision recordings from 58 participants performing a sequential word reading task with words and pseudowords, with a button press for pseudoword detection. The study tested whether similarity judgments predict N400 amplitude differences between taxonomic category members and thematic associates. Recordings were made at 500 Hz with 27 EEG and 3 EOG channels.",
+  "methods_description": "Recordings used a Brain Products BrainAmp DC amplifier with an elastic EasyCap (26 scalp electrodes plus right mastoid) and three EOG channels, sampled at 500 Hz with a left mastoid online reference. Participants viewed 400 trials of words and pseudowords and pressed a button when they detected a pseudoword. Event markers encode stimulus, item, and category codes.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,7 +22,7 @@
       "term": "event-related potentials"
     },
     {
-      "term": "semantic similarity"
+      "term": "semantic processing"
     },
     {
       "term": "word reading"
@@ -65,11 +65,13 @@
     },
     {
       "funder_name": "NSF",
-      "award_number": "TWC SBE-1422417"
+      "award_number": "SBE-1422417",
+      "award_title": "TWC"
     },
     {
       "funder_name": "NSF",
-      "award_number": "TWC SBE-1564046"
+      "award_number": "SBE-1564046",
+      "award_title": "TWC"
     }
   ],
   "resource_type_general": "Dataset",
@@ -82,11 +84,13 @@
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "303054eedf47ad67d3c325ae4462244b40f53e7551edd0f1e68e1c5005b5a89b"
+  "source_hash": "6100b5053912d1b6d369589e20caf59fe4f523705fbb633f8712570f8acfec03"
 }
