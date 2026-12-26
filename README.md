@@ -30,7 +30,7 @@ The source contains 60 raw BrainVision recordings in `data/eeg_data/raw/`. The 6
 
 The study used a Brain Products BrainAmp DC amplifier with a 250 Hz low-pass filter and a 10 s high-pass time constant. The online reference for EEG and EOG was the left mastoid. The paper describes an elastic EasyCap with 26 scalp electrodes. In 58 original headers the acquisition notes indicate that the notch and software filters were off. The other two lacked this information, so their sidecars report `SoftwareFilters` as `n/a`.
 
-Each recording has 27 EEG channels (26 scalp channels and the right mastoid) and three EOG channels (`LE`, `LHE` and `RHE`). The channel tables follow the header labels and give units in microvolts. The source location file orders labels differently, so this conversion omits electrode coordinates.
+Each recording has 30 channels (27 EEG channels: 26 scalp channels and the right mastoid, plus 3 EOG channels (`LE`, `LHE` and `RHE`). The channel tables follow the header labels and give units in microvolts. The source location file orders labels differently, so this conversion omits electrode coordinates.
 
 Recording durations use the full sample count divided by 500 Hz. The [NeuralReport summary](derivatives/neuralreport/report.html) covers recording metadata and timelines.
 
@@ -53,3 +53,10 @@ This sentence is quoted word for word from the Participants section of the paper
 ## Licence
 
 CC0 1.0 Universal. The OSF project states the licence "CC0 1.0 Universal" and DataCite lists "Creative Commons Zero v1.0 Universal" for doi:10.17605/osf.io/ctzhk. `License` in `dataset_description.json` is `CC0-1.0`.
+
+## File organization
+
+The dataset follows the BIDS-EEG directory layout:
+- `dataset_description.json`, `participants.tsv`, `participants.json`, `LICENSE`, `README.md`, `CHANGES`
+- `sub-XX/eeg/` containing the BrainVision recording triplet (`_eeg.vhdr`, `_eeg.vmrk`, `_eeg.eeg`) and sidecars (`_eeg.json`, `_channels.tsv`, `_events.tsv`, `_events.json`)
+- `derivatives/neuralreport/report.html` containing the NeuralReport summary
