@@ -1,6 +1,6 @@
 1.0.5	2026-12-26
   - Documented the 60 current headers, earlier versions and anonymization in README.md.
-  - Pinned the OSF snapshot to 2020-02-10, clarified participant labels and added the CC0 license text.
+  - Pinned the OSF snapshot to 2020-02-10, clarified participant labels and added the CC0-1.0 license text.
   - Calculated recording durations from all samples, including the final sample interval.
   - Added the NeuralReport quality report.
 
