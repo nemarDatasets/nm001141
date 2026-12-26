@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Similarity Judgments Predict N400 Amplitude Differences between Taxonomic Category Members and Thematic Associates",
-  "description": "Raw EEG dataset of 60 continuous BrainVision recordings from 58 participants performing a sequential word reading task with words and pseudowords, with a button press for pseudoword detection. The study tested whether similarity judgments predict N400 amplitude differences between taxonomic category members and thematic associates. Recordings were made at 500 Hz with 27 EEG and 3 EOG channels.",
-  "methods_description": "Recordings used a Brain Products BrainAmp DC amplifier with an elastic EasyCap (26 scalp electrodes plus right mastoid) and three EOG channels, sampled at 500 Hz with a left mastoid online reference. Participants viewed 400 trials of words and pseudowords and pressed a button when they detected a pseudoword. Event markers encode stimulus, item, and category codes.",
+  "description": "Raw EEG dataset of 60 continuous BrainVision recordings from 58 participants performing a sequential word reading task with words and pseudowords. The study tested whether similarity judgments predict N400 amplitude differences between taxonomic category members and thematic associates. Recordings were made at 500 Hz with 26 scalp electrodes plus mastoid and EOG channels, and event tables document the trial structure.",
+  "methods_description": "EEG was recorded with a Brain Products BrainAmp DC amplifier at 500 Hz (16-bit, 0.1 microvolt resolution) using an elastic EasyCap with 26 scalp electrodes, a right mastoid channel and 3 EOG channels, referenced online to the left mastoid. Participants read words and pseudowords sequentially and pressed a button upon detecting a pseudoword; 400 trials were scheduled per session.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,13 +22,16 @@
       "term": "event-related potentials"
     },
     {
-      "term": "semantic processing"
+      "term": "semantic similarity"
+    },
+    {
+      "term": "taxonomic categories"
+    },
+    {
+      "term": "thematic associates"
     },
     {
       "term": "word reading"
-    },
-    {
-      "term": "taxonomic and thematic relations"
     }
   ],
   "related_identifiers": [
@@ -92,5 +95,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "6100b5053912d1b6d369589e20caf59fe4f523705fbb633f8712570f8acfec03"
+  "source_hash": "772d89177146e1f1bd86883888129c36ad9fd371cdde3778ce219330cd78ade2"
 }
