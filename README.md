@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001141-blue)](https://doi.org/10.82901/nemar.nm001141)
+
 # Similarity Judgments Predict N400 Amplitude Differences between Taxonomic Category Members and Thematic Associates
 
 This raw EEG dataset contains 60 continuous BrainVision recordings from 58 participants during sequential word reading. The recordings total 32.14 hours at 500 Hz. The study examined whether judgments of similarity predict differences in the N400 response to taxonomically and thematically related words.
