@@ -14,10 +14,10 @@
     "Description": "Zero-based sample index of the marker in the recording (the .vmrk position minus 1)."
   },
   "value": {
-    "Description": "Trigger code exactly as recorded: the integer N of the Stimulus marker 'S N' in the .vmrk file (for example 'S 14' is 14, 'S100' is 100). It is not an index assigned during conversion."
+    "Description": "Numeric event code. It equals the integer N of the Stimulus marker 'S N' in the .vmrk file, except where that code is used for more than one role in this dataset. There, one value per trial_type replaces it: 1001 = unrelated_reg, 1002 = cat_code, 1003 = item_code, 1004 = unassigned_code, 1005 = pseudowords. For item_code this applies only to the item codes that also occur in another role; for the other four it applies to all rows. The original code is always in the marker column."
   },
   "trial_type": {
-    "Description": "Role of the marker in the trial. The three code fields sent after each trial start follow the order of the upstream presentation script (tthemerp.m: trial start, experiment code at stimulus onset, item code, category code, trial end) and the upstream bin descriptor (item_inventory_bdf.txt: {100}.{experiment code}{item 1-80}{category 1-6}{99}). Roles were assigned only to trials that contain exactly this sequence (button presses, code 255, may occur anywhere); other codes are 'unassigned_code'.",
+    "Description": "Role of the marker in the trial. The three code fields sent after each trial start follow the order of the upstream presentation script (tthemerp.m: trial start, experiment code at stimulus onset, item code, category code, trial end) and the upstream bin descriptor (item_inventory_bdf.txt: {100}.{experiment code}{item 1-80}{category 1-6}{99}). Roles were assigned only to trials that contain exactly this sequence (button presses, code 255, may occur anywhere); other codes are 'unassigned_code'. All codes named here and in the levels below are the original codes, as given in the marker column.",
     "Levels": {
       "trial_start": "Code 100: trial start (trial_start_pins in the upstream presentation script; first element of every bin pattern in the bin descriptor).",
       "unrelated_reg": "Code at stimulus onset in the range 10-22: the range the upstream bin descriptor lists under its bin 'unrelated_reg'.",

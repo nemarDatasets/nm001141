@@ -36,9 +36,19 @@ Recording durations use the full sample count divided by 500 Hz. The [NeuralRepo
 
 ## Events
 
-The event tables contain one row per Stimulus marker, 118,750 rows in total. They exclude New Segment markers. The `marker` column preserves the description and `value` gives its numeric code. The event sidecars document the `trial_type` labels using the presentation script and bin definitions.
+The event tables contain one row per Stimulus marker, 118,750 rows in total. They exclude New Segment markers. The `marker` column holds the marker text as recorded. The event sidecars document the `trial_type` labels using the presentation script and bin definitions.
 
-A trial starts with 100, followed by the stimulus code, item code (1–80), category code (1–6) and end marker 99. Stimulus codes distinguish unrelated words (10–22), pseudowords (23 or 27), taxonomic category members (110 or 111) and thematic associates (220 or 222). Button presses (255) can occur anywhere. Codes with ambiguous roles outside complete sequences are marked `unassigned_code`.
+A trial starts with 100, followed by the stimulus code, item code (1–80), category code (1–6) and end marker 99. Stimulus codes distinguish unrelated words (10–22), pseudowords (23 or 27), taxonomic category members (110 or 111) and thematic associates (220 or 222). Button presses (255) can occur anywhere. Codes with ambiguous roles outside complete sequences are marked `unassigned_code`. These are the original codes, as given in the `marker` column.
+
+The `value` column is numeric. It equals the original code, except where that code is used for more than one role. There, one value per `trial_type` replaces it, so that each value has a single meaning. This affects 46,721 of the 118,750 rows.
+
+| `value` | `trial_type` | Rows changed | Original codes |
+| --- | --- | ---: | --- |
+| 1001 | `unrelated_reg` | 13,668 (all) | 10 to 21 |
+| 1002 | `cat_code` | 22,772 (all) | 1 to 6 |
+| 1003 | `item_code` | 5,701 of 22,772 | 20 of the codes 1 to 27 |
+| 1004 | `unassigned_code` | 33 (all) | 1 to 23 |
+| 1005 | `pseudowords` | 4,547 (all) | 23 and 27 |
 
 ## What was left out
 
@@ -60,7 +70,3 @@ The dataset follows the BIDS-EEG directory layout:
 - `dataset_description.json`, `participants.tsv`, `participants.json`, `LICENSE`, `README.md`, `CHANGES`
 - `sub-XX/eeg/` containing the BrainVision recording triplet (`_eeg.vhdr`, `_eeg.vmrk`, `_eeg.eeg`) and sidecars (`_eeg.json`, `_channels.tsv`, `_events.tsv`, `_events.json`)
 - `derivatives/neuralreport/report.html` containing the NeuralReport summary
-
-
-## Event Codes
-Reused numeric trigger codes in `*_events.tsv` were disambiguated in the `value` column (mapped consistently by `trial_type`: `unrelated_reg=1001`, `cat_code=1002`, `item_code=1003`, `unassigned_code=1004`, `pseudowords=1005`), while the original raw trigger codes are preserved in the `marker` column.

@@ -1,4 +1,5 @@
 1.0.7 2026-12-26
+	- Corrected the description of the value column in all 60 *_events.json files and in the README: values 1001 to 1005 replace reused codes, and the marker column holds the original codes. No recording or event table changed.
 	- Disambiguated all 17 remaining reused numeric event codes in *_events.tsv value column (raw trigger codes preserved in marker).
 
 1.0.6 2026-12-26
