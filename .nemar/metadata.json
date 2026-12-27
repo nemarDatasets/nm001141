@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Similarity Judgments Predict N400 Amplitude Differences between Taxonomic Category Members and Thematic Associates",
-  "description": "Raw EEG dataset of 60 continuous BrainVision recordings from 58 participants performing a sequential word-reading task with words and pseudowords. It was collected to test whether similarity judgments predict N400 amplitude differences between taxonomic category members and thematic associates. Recordings were made at 500 Hz with 27 EEG and 3 EOG channels and include event markers for each trial.",
-  "methods_description": "Recordings used a Brain Products BrainAmp DC amplifier (250 Hz low-pass, 10 s high-pass time constant) with an elastic EasyCap carrying 26 scalp electrodes, plus a right mastoid and 3 EOG channels. The online reference was the left mastoid and the sampling rate was 500 Hz. Participants viewed words and pseudowords and pressed a button when they detected a pseudoword.",
+  "description": "Raw EEG recordings from 58 participants performing a sequential word-reading task in which words and pseudowords were presented and participants pressed a button on detecting a pseudoword. The study tested whether similarity judgments predict N400 amplitude differences between taxonomic category members and thematic associates. The dataset comprises 60 continuous BrainVision recordings (about 32 hours at 500 Hz) with 27 EEG and 3 EOG channels, plus event markers.",
+  "methods_description": "EEG was recorded with a Brain Products BrainAmp DC amplifier at 500 Hz (250 Hz low-pass, 10 s high-pass time constant) using an elastic EasyCap with 26 scalp electrodes, a right mastoid electrode and 3 EOG channels, referenced online to the left mastoid. Participants viewed words and pseudowords over 400 scheduled trials and pressed a button for pseudowords.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -90,5 +90,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "9539e1c3157a87967985e20c53e3f27047ad38ed78c9c08e59a17d8ff341ccf1"
+  "source_hash": "10076d0af298db64450c5d36d484b2dc70c32a69b21c8e150f6bb857317550c3"
 }
